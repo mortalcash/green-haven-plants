@@ -1,0 +1,771 @@
+
+/* 1. Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Website colour variables */
+:root {
+    --primary-green: #234b35;
+    --dark-green: #163524;
+    --light-green: #e8f0e9;
+    --cream: #f8f6ef;
+    --white: #ffffff;
+    --text-dark: #26332b;
+    --text-light: #666666;
+}
+
+/* 3. General website styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* 4. Images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* 5. Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 6. Buttons */
+button {
+    font-family: inherit;
+    cursor: pointer;
+}/* HEADER */
+header {
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* WEBSITE NAME */
+header h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* NAVIGATION LINKS */
+nav ul li a {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+nav ul li a:hover {
+    color: #c5e5c8;
+}
+
+/* HOMEPAGE HERO SECTION */
+#home {
+    background: linear-gradient(135deg, #234b35, #163524);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* HOMEPAGE HEADING */
+#home h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* HOMEPAGE DESCRIPTION */
+#home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* EXPLORE PLANTS LINK */
+#home a {
+    display: inline-block;
+    background-color: var(--white);
+    color: var(--primary-green);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER EFFECT */
+#home a:hover {
+    background-color: #c5e5c8;
+    transform: translateY(-3px);
+}/* PLANT CATALOGUE SECTION */
+#plants {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* SECTION HEADING */
+#plants h2 {
+    font-size: 32px;
+    color: var(--primary-green);
+    margin-bottom: 10px;
+}
+
+/* SECTION DESCRIPTION */
+#plants p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+/* PLANT CARD CONTAINER */
+.plant-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* INDIVIDUAL PLANT CARD */
+.plant-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* CARD HOVER EFFECT */
+.plant-card:hover {
+    transform: translateY(-5px);
+}
+
+/* PLANT IMAGE */
+.plant-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* PLANT NAME */
+.plant-card h3 {
+    color: var(--primary-green);
+    font-size: 20px;
+    margin: 15px 10px 5px;
+}
+
+/* PLANT DESCRIPTION */
+.plant-card p {
+    padding: 0 12px;
+    margin-bottom: 10px;
+}
+
+/* PLANT PRICE */
+.plant-card .price {
+    color: var(--dark-green);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ENQUIRE BUTTON */
+.plant-card button {
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* BUTTON HOVER */
+.plant-card button:hover {
+    background-color: var(--dark-green);
+}
+
+/* PLANT CATEGORIES SECTION */
+#categories {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: var(--light-green);
+}
+
+/* CATEGORY HEADING */
+#categories h2 {
+    color: var(--primary-green);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* CATEGORY DESCRIPTION */
+#categories p {
+    color: var(--text-light);
+    margin-bottom: 25px;
+}
+
+/* CATEGORY BUTTON CONTAINER */
+.category-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* CATEGORY BUTTONS */
+.category-container button {
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* CATEGORY BUTTON HOVER */
+.category-container button:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+/* PLANT CARE SECTION */
+#care {
+    padding: 60px 5%;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+/* CARE SECTION HEADING */
+#care h2 {
+    font-size: 32px;
+    color: var(--primary-green);
+    margin-bottom: 30px;
+}
+
+/* CARE CARDS CONTAINER */
+.care-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* INDIVIDUAL CARE CARD */
+.care-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* CARE CARD HEADING */
+.care-card h3 {
+    color: var(--primary-green);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* CARE TOPICS */
+.care-topic {
+    margin-bottom: 15px;
+}
+
+/* CARE TOPIC HEADING */
+.care-topic h4 {
+    color: var(--dark-green);
+    margin-bottom: 5px;
+}
+
+/* CARE TOPIC DESCRIPTION */
+.care-topic p {
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+/* GALLERY SECTION */
+#gallery {
+    padding: 60px 5%;
+    background-color: var(--light-green);
+    text-align: center;
+}
+
+/* GALLERY HEADING */
+#gallery h2 {
+    font-size: 32px;
+    color: var(--primary-green);
+    margin-bottom: 10px;
+}
+
+/* GALLERY DESCRIPTION */
+#gallery p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+/* GALLERY CONTAINER */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* GALLERY IMAGE CONTAINER */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* GALLERY IMAGES */
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+/* GALLERY SECTION */
+#gallery {
+    padding: 60px 5%;
+    background-color: var(--light-green);
+    text-align: center;
+}
+
+#gallery h2 {
+    font-size: 32px;
+    color: var(--primary-green);
+    margin-bottom: 10px;
+}
+
+#gallery p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+/* GALLERY GRID */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* GALLERY IMAGE BOX */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* GALLERY IMAGES */
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+/* CONTACT SECTION */
+#contact {
+    padding: 60px 5%;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+/* CONTACT HEADING */
+#contact h2 {
+    color: var(--primary-green);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* CONTACT INTRODUCTION */
+#contact > p {
+    color: var(--text-light);
+    margin-bottom: 35px;
+}
+
+/* CONTACT OPTION CARDS */
+.contact-option {
+    display: inline-block;
+    vertical-align: top;
+    background-color: var(--white);
+    width: 42%;
+    max-width: 450px;
+    min-width: 260px;
+    padding: 30px 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* CONTACT CARD HEADING */
+.contact-option h3 {
+    color: var(--primary-green);
+    margin-bottom: 12px;
+}
+
+/* CONTACT CARD DESCRIPTION */
+.contact-option p {
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+/* CONTACT LINKS */
+.contact-option a {
+    display: inline-block;
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* CONTACT LINK HOVER */
+.contact-option a:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+
+/* LOGIN SECTION */
+#login,
+#register {display: none;
+   
+}
+
+/* LOGIN HEADING */
+#login h2,
+#register h2 {
+    color: var(--primary-green);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* LOGIN INTRODUCTION */
+#login > p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+/* LOGIN CARDS */
+.login-container {
+    display: inline-block;
+    vertical-align: top;
+    background-color: var(--white);
+    width: 42%;
+    max-width: 450px;
+    min-width: 280px;
+    padding: 30px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* LOGIN CARD HEADINGS */
+.login-container h3 {
+    color: var(--primary-green);
+    margin-bottom: 15px;
+}
+
+/* LOGIN CARD TEXT */
+.login-container p {
+    color: var(--text-light);
+    margin-bottom: 12px;
+}
+
+/* FORM LABELS */
+#login label,
+#register label {
+    display: block;
+    color: var(--text-dark);
+    font-weight: bold;
+    margin: 12px 0 5px;
+}
+
+/* FORM INPUT FIELDS */
+#login input,
+#register input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* INPUT FOCUS EFFECT */
+#login input:focus,
+#register input:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 5px rgba(35, 75, 53, 0.2);
+}
+
+/* FORM BUTTONS */
+#login button,
+#register button {
+    width: 100%;
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER EFFECT */
+#login button:hover,
+#register button:hover {
+    background-color: var(--dark-green);
+}
+
+/* REGISTRATION SECTION */
+#register {
+    padding: 60px 20px;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+/* REGISTRATION DESCRIPTION */
+#register > p {
+    color: var(--text-light);
+    margin-bottom: 25px;
+}
+
+/* REGISTRATION FORM */
+#register form {
+    background-color: var(--white);
+    max-width: 500px;
+    margin: 25px auto 0;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* TABLET RESPONSIVENESS */
+@media screen and (max-width: 900px) {
+
+    .plant-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .care-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 600px) {
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    /* HOMEPAGE */
+    #home {
+        padding: 70px 15px;
+    }
+
+    #home h2 {
+        font-size: 29px;
+    }
+
+    #home p {
+        font-size: 15px;
+    }
+
+    /* PLANT CATALOGUE */
+    .plant-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* GALLERY */
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* CARE GUIDES */
+    .care-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* CONTACT CARDS */
+    .contact-option {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 15px 0;
+    }
+
+    /* LOGIN CARDS */
+    .login-container {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 15px 0;
+    }
+
+    /* REGISTRATION FORM */
+    #register form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* SECTION HEADINGS */
+    #plants h2,
+    #categories h2,
+    #care h2,
+    #gallery h2,
+    #contact h2,
+    #login h2,
+    #register h2 {
+        font-size: 26px;
+    }
+}
+
+/* PLANT CARE ACCORDION */
+
+.care-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.care-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e0e8df;
+}
+
+.care-card h3 {
+    margin: 0;
+}
+
+.care-toggle {
+    width: 100%;
+    padding: 18px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #245c35;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Arrow icon */
+
+.care-toggle::after {
+    content: "+";
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.care-toggle[aria-expanded="true"]::after {
+    content: "−";
+}
+
+.care-toggle:hover {
+    background-color: #367b49;
+}
+
+.care-toggle:focus-visible {
+    outline: 3px solid #a5d6a7;
+    outline-offset: 3px;
+}
+
+/* Expanded care information */
+
+.care-content {
+    padding: 20px 10px 5px;
+}
+
+.care-content[hidden] {
+    display: none !important;
+}
+
+.care-topic {
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background-color: #f3f8f1;
+    border-left: 4px solid #367b49;
+    border-radius: 5px;
+}
+
+.care-topic h4 {
+    color: #245c35;
+    margin-bottom: 7px;
+    font-size: 16px;
+}
+
+.care-topic p {
+    color: #444444;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+

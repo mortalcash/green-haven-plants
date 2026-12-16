@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Green Haven Plants offers beautiful plants and practical plant guides.">
+
+    <title>Green Haven Plants | Bring Nature Home</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+    <header>
+        <h1>Green Haven Plants</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#home" onclick="showPage('home'); return false;">Home</a></li>
+
+                <li><a href="#plants" onclick="showPage('home', 'plants'); return false;">Our Plants</a></li>
+
+                <li><a href="#categories" onclick="showPage('home', 'categories'); return false;">Categories</a></li>
+
+                <li><a href="#care" onclick="showPage('home', 'care'); return false;">Plant Care</a></li>
+
+                <li><a href="#gallery" onclick="showPage('home', 'gallery'); return false;">Gallery</a></li>
+
+                <li><a href="#contact" onclick="showPage('home', 'contact'); return false;">Contact Us</a></li>
+
+                <li><a href="#login" onclick="showPage('login'); return false;">Login</a></li>
+
+                <li><a href="#register" onclick="showPage('signup'); return false;">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HOMEPAGE SECTION -->
+    <section id="home">
+
+        <h2>Bring Nature Into Your Home</h2>
+
+        <p>Discover beautiful plants and learn how to care for them.</p>
+
+        <a href="#plants" onclick="showPage('home', 'plants'); return false;">
+            Explore our plants
+        </a>
+
+    </section>
+
+
+    <!-- PLANT CATALOGUE SECTION -->
+    <section id="plants">
+
+        <h2>Our Plants</h2>
+
+        <p>Explore our collection of beautiful plants.</p>
+
+
+        <!-- PLANT CATEGORIES -->
+        <section id="categories">
+
+            <h2>Explore Plant Categories</h2>
+
+            <p>Find plants that suit your home, garden and lifestyle.</p>
+
+            <div class="category-container">
+
+                <button onclick="filterPlants('indoor')">Indoor Plants</button>
+
+                <button onclick="filterPlants('outdoor')">Outdoor Plants</button>
+
+                <button onclick="filterPlants('flowering')">Flowering Plants</button>
+
+                <button onclick="filterPlants('succulent')">Succulents</button>
+
+                <button onclick="filterPlants('all')">View All Plants</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLANT CARDS -->
+        <div class="plant-container">
+
+            <!-- PLANT 1 -->
+            <div class="plant-card" data-category="indoor">
+
+                <img src="./images/snake plant.jpg" alt="Snake Plant">
+
+                <h3>Snake Plant</h3>
+
+                <p>A beautiful indoor plant that is easy to maintain.</p>
+
+                <p class="price">$8,000</p>
+
+                <button onclick="enquire('snakePlant')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 2 -->
+            <div class="plant-card" data-category="succulent">
+
+                <img src="./images/aloevera.jpg" alt="Aloe Vera">
+
+                <h3>Aloe Vera Plant</h3>
+
+                <p>A beautiful plant suitable for indoor spaces.</p>
+
+                <p class="price">$3,500</p>
+
+                <button onclick="enquire('aloeVera')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 3 -->
+            <div class="plant-card" data-category="indoor">
+
+                <img src="./images/peace lily.jpg" alt="Peace Lily">
+
+                <h3>Peace Lily Flower</h3>
+
+                <p>An elegant flower suitable for indoor spaces.</p>
+
+                <p class="price">$5,000</p>
+
+                <button onclick="enquire('peaceLily')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 4 -->
+            <div class="plant-card" data-category="indoor">
+
+                <img src="./images/money plant.jpg" alt="Money Plant">
+
+                <h3>Money Plant</h3>
+
+                <p>A popular decorative plant suitable for indoor purposes.</p>
+
+                <p class="price">$4,000</p>
+
+                <button onclick="enquire('moneyPlant')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 5 -->
+            <div class="plant-card" data-category="outdoor flowering">
+
+                <img src="./images/daisy plant.jpg" alt="Daisy Plant">
+
+                <h3>Daisy Plant</h3>
+
+                <p>A beautiful flowering plant with colourful flowers.</p>
+
+                <p class="price">$7,000</p>
+
+                <button onclick="enquire('daisy')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 6 -->
+            <div class="plant-card" data-category="outdoor flowering">
+
+                <img src="./images/rose plant.jpg" alt="Rose Flower">
+
+                <h3>Rose Flower</h3>
+
+                <p>A beautiful flowering plant suitable for gardens and decoration.</p>
+
+                <p class="price">$8,000</p>
+
+                <button onclick="enquire('rose')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 7 -->
+            <div class="plant-card" data-category="indoor">
+
+                <img src="./images/monstera plant.jpg" alt="Monstera">
+
+                <h3>Monstera Flower</h3>
+
+                <p>A tropical plant famous for its large split leaves.</p>
+
+                <p class="price">$10,000</p>
+
+                <button onclick="enquire('monstera')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 8 -->
+            <div class="plant-card" data-category="succulent">
+
+                <img src="./images/Jade plant.jpg" alt="Jade Plant">
+
+                <h3>Jade Plant</h3>
+
+                <p>A small succulent with thick, fleshy green leaves.</p>
+
+                <p class="price">$5,000</p>
+
+                <button onclick="enquire('jadePlant')">Enquire Now</button>
+
+            </div>
+
+
+            <!-- PLANT 9 -->
+            <div class="plant-card" data-category="indoor outdoor">
+
+                <img src="./images/Areca palm plant.jpg" alt="Areca Palm">
+
+                <h3>Areca Palm</h3>
+
+                <p>A tropical palm that gives indoor spaces a natural look.</p>
+
+                <p class="price">$15,000</p>
+
+                <button onclick="enquire('arecaPalm')">Enquire Now</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PLANT CARE SECTION -->
+    <section id="care">
+
+    <h2>Plant Care Guides</h2>
+
+    <p>Learn how to care for your plants and keep them healthy.</p>
+
+    <div class="care-container">
+
+        <!-- SNAKE PLANT CARE -->
+        <div class="care-card">
+
+            <h3>
+                <button class="care-toggle" type="button"
+                    onclick="toggleCare(this)" aria-expanded="false">
+                    Snake Plant Care
+                </button>
+            </h3>
+
+            <div class="care-content" hidden>
+                <div class="care-topic">
+                    <h4>Watering</h4>
+                    <p>Water your snake plant when the soil is completely dry. Avoid overwatering.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Sunlight</h4>
+                    <p>Snake plants grow well in indirect sunlight and can tolerate low light.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Soil</h4>
+                    <p>Use well-draining soil, preferably a succulent or cactus potting mix.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Maintenance</h4>
+                    <p>Remove damaged leaves and clean the leaves occasionally.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ALOE VERA CARE -->
+        <div class="care-card">
+
+            <h3>
+                <button class="care-toggle" type="button"
+                    onclick="toggleCare(this)" aria-expanded="false">
+                    Aloe Vera Care
+                </button>
+            </h3>
+
+            <div class="care-content" hidden>
+                <div class="care-topic">
+                    <h4>Watering</h4>
+                    <p>Water only when the soil has dried out completely.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Sunlight</h4>
+                    <p>Aloe Vera prefers bright light and some direct sunlight.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Soil</h4>
+                    <p>Use sandy, well-draining soil suitable for succulents.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Maintenance</h4>
+                    <p>Remove dry leaves and avoid leaving water around the roots.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PEACE LILY CARE -->
+        <div class="care-card">
+
+            <h3>
+                <button class="care-toggle" type="button"
+                    onclick="toggleCare(this)" aria-expanded="false">
+                    Peace Lily Care
+                </button>
+            </h3>
+
+            <div class="care-content" hidden>
+                <div class="care-topic">
+                    <h4>Watering</h4>
+                    <p>Water when the top layer of soil begins to dry.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Sunlight</h4>
+                    <p>Keep it in bright, indirect sunlight.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Soil</h4>
+                    <p>Use rich, well-draining potting soil.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Maintenance</h4>
+                    <p>Remove dead flowers and leaves to encourage healthy growth.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONSTERA CARE -->
+        <div class="care-card">
+
+            <h3>
+                <button class="care-toggle" type="button"
+                    onclick="toggleCare(this)" aria-expanded="false">
+                    Monstera Care
+                </button>
+            </h3>
+
+            <div class="care-content" hidden>
+                <div class="care-topic">
+                    <h4>Watering</h4>
+                    <p>Water when the upper layer of soil becomes dry.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Sunlight</h4>
+                    <p>Provide bright, indirect sunlight. Avoid harsh direct sunlight.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Soil</h4>
+                    <p>Use a loose, well-draining soil mixture.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Maintenance</h4>
+                    <p>Clean the leaves, trim damaged parts and provide support as it grows.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery">
+
+        <h2>Our Plant Gallery</h2>
+
+        <p>Explore the beauty of nature through our collection.</p>
+
+        <div class="gallery-container">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=600"
+                    alt="Indoor green plants">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600"
+                    alt="Decorative potted plant">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600"
+                    alt="Tropical plants">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600"
+                    alt="Succulent collection">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?w=600"
+                    alt="Garden plants">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+                    alt="Lush green nature">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact & Enquiries</h2>
+
+        
+        <p>
+            Interested in purchasing a plant?
+            Have questions about plant care?
+            Reach out to us through any of these options below.
+        </p>
+
+
+        <!-- WHATSAPP CONTACT -->
+        <div class="contact-option">
+
+            <h3>Chat with us on WhatsApp</h3>
+
+            <p>Send us a direct message on WhatsApp.</p>
+
+            <a href="https://wa.me/2348038298984?text=Hello%20Green%20Haven%20Plants%2C%20I%20am%20interested%20in%20your%20plants."
+                target="_blank"
+                rel="noopener noreferrer">
+                Chat on WhatsApp
+            </a>
+
+        </div>
+
+
+        <!-- EMAIL CONTACT -->
+        <div class="contact-option">
+
+            <h3>Send us an Email</h3>
+
+            <p>Contact us for plant prices, purchase enquiries or any troubleshooting.</p>
+
+            <a href="mailto:mortalcash3@gmail.com?subject=Plant%20Purchase%20Enquiry">
+                Send an Email
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOMER AND ADMIN LOGIN SECTION -->
+    <section id="login">
+
+        <h2>Welcome to Green Haven Plants</h2>
+
+        <p>Choose your account type to continue.</p>
+
+
+        <!-- CUSTOMER LOGIN -->
+        <div class="login-container">
+
+            <h3>Customer Login</h3>
+
+            <p>Access your customer account.</p>
+
+            <form id="customerLoginForm">
+
+                <label for="customerEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="customerEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="customerPassword">Password</label>
+
+                <input
+                    type="password"
+                    id="customerPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">Customer Login</button>
+
+            </form>
+
+            <p>Don't have an account?</p>
+
+            <a href="#register" onclick="showPage('signup'); return false;">
+                Create an Account
+            </a>
+
+        </div>
+
+
+        <!-- ADMINISTRATOR LOGIN -->
+        <div class="login-container">
+
+            <h3>Administrator Login</h3>
+
+            <p>Authorized personnel only.</p>
+
+            <form id="adminLoginForm">
+
+                <label for="adminEmail">Administrator Email</label>
+
+                <input
+                    type="email"
+                    id="adminEmail"
+                    placeholder="Enter administrator email"
+                    required
+                >
+
+                <label for="adminPassword">Password</label>
+
+                <input
+                    type="password"
+                    id="adminPassword"
+                    placeholder="Enter administrator password"
+                    required
+                >
+
+                <button type="submit">Administrator Login</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOMER REGISTRATION SECTION -->
+    <section id="register">
+
+        <h2>Create Your Customer Account</h2>
+
+        <p>Join Green Haven Plants today.</p>
+
+        <form id="registrationForm">
+
+            <label for="registerName">Full Name</label>
+
+            <input
+                type="text"
+                id="registerName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="registerEmail">Email Address</label>
+
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="registerPassword">Create Password</label>
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Create a password"
+                required
+            >
+
+            <label for="confirmPassword">Confirm Password</label>
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm your password"
+                required
+            >
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- WEBSITE FOOTER -->
+    <footer>
+
+        <p>&copy; 2026 Green Haven Plants. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
