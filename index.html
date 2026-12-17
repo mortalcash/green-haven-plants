@@ -93,7 +93,7 @@
             <!-- PLANT 1 -->
             <div class="plant-card" data-category="indoor">
 
-                <img src="./snake plant.jpg" alt="Snake Plant">
+                <img src="./images/snake plant.jpg" alt="Snake Plant">
 
                 <h3>Snake Plant</h3>
 
@@ -109,7 +109,7 @@
             <!-- PLANT 2 -->
             <div class="plant-card" data-category="succulent">
 
-                <img src="./aloevera.jpg" alt="Aloe Vera">
+                <img src="./images/aloevera.jpg" alt="Aloe Vera">
 
                 <h3>Aloe Vera Plant</h3>
 
@@ -125,7 +125,7 @@
             <!-- PLANT 3 -->
             <div class="plant-card" data-category="indoor">
 
-                <img src="./peace lily.jpg" alt="Peace Lily">
+                <img src="./images/peace lily.jpg" alt="Peace Lily">
 
                 <h3>Peace Lily Flower</h3>
 
@@ -141,7 +141,7 @@
             <!-- PLANT 4 -->
             <div class="plant-card" data-category="indoor">
 
-                <img src="./money plant.jpg" alt="Money Plant">
+                <img src="./images/money plant.jpg" alt="Money Plant">
 
                 <h3>Money Plant</h3>
 
@@ -157,11 +157,11 @@
             <!-- PLANT 5 -->
             <div class="plant-card" data-category="outdoor flowering">
 
-                <img src="./daisy plant.jpg" alt="Daisy Plant">
+                <img src="./images/daisy plant.jpg" alt="Daisy Plant">
 
                 <h3>Daisy Plant</h3>
 
-                <p>A beautiful flowering plant with colourful flowers.</p>
+                <p>A beautiful flowering plant with colorful flowers.</p>
 
                 <p class="price">$7,000</p>
 
@@ -173,7 +173,7 @@
             <!-- PLANT 6 -->
             <div class="plant-card" data-category="outdoor flowering">
 
-                <img src="./rose plant.jpg" alt="Rose Flower">
+                <img src="./images/rose flower.jpg" alt="Rose Flower">
 
                 <h3>Rose Flower</h3>
 
@@ -189,15 +189,15 @@
             <!-- PLANT 7 -->
             <div class="plant-card" data-category="indoor">
 
-                <img src="./monstera plant.jpg" alt="Monstera">
+                <img src="./images/swiss cheese plant.jpg" alt="Swiss cheese plant">
 
-                <h3>Monstera Flower</h3>
+                <h3>Swiss cheese Plant</h3>
 
                 <p>A tropical plant famous for its large split leaves.</p>
 
                 <p class="price">$10,000</p>
 
-                <button onclick="enquire('monstera')">Enquire Now</button>
+                <button onclick="enquire('swiss cheese plant')">Enquire Now</button>
 
             </div>
 
@@ -205,7 +205,7 @@
             <!-- PLANT 8 -->
             <div class="plant-card" data-category="succulent">
 
-                <img src="./Jade plant.jpg" alt="Jade Plant">
+                <img src="./images/Jade plant.jpg" alt="Jade Plant">
 
                 <h3>Jade Plant</h3>
 
@@ -221,7 +221,7 @@
             <!-- PLANT 9 -->
             <div class="plant-card" data-category="indoor outdoor">
 
-                <img src="./Areca palm plant.jpg" alt="Areca Palm">
+                <img src="./images/areca palm.jpg" alt="Areca Palm">
 
                 <h3>Areca Palm</h3>
 
@@ -232,6 +232,22 @@
                 <button onclick="enquire('arecaPalm')">Enquire Now</button>
 
             </div>
+
+            <!--plant 10-->
+             <div class="plant-card" data-category="indoor outdoor">
+
+                <img src="./images/spider plant.jpeg" alt="Spider Plant">
+
+                <h3>Spider Plant</h3>
+
+                <p>A tropical plant that gives indoor spaces a natural look.</p>
+
+                <p class="price">$3,000</p>
+
+                <button onclick="enquire('spiderPlant')">Enquire Now</button>
+
+            </div>
+
 
         </div>
 
@@ -260,7 +276,7 @@
             <div class="care-content" hidden>
                 <div class="care-topic">
                     <h4>Watering</h4>
-                    <p>Water your snake plant when the soil is completely dry. Avoid overwatering.</p>
+                    <p>Water your snake plant when the soil is completely dry. Avoid over watering.</p>
                 </div>
 
                 <div class="care-topic">
@@ -346,13 +362,13 @@
             </div>
         </div>
 
-        <!-- MONSTERA CARE -->
+        <!-- SWISS CHEESE PLANT CARE -->
         <div class="care-card">
 
             <h3>
                 <button class="care-toggle" type="button"
                     onclick="toggleCare(this)" aria-expanded="false">
-                    Monstera Care
+                    Swiss cheese Plant Care
                 </button>
             </h3>
 
@@ -379,6 +395,39 @@
             </div>
         </div>
 
+         <!-- SPIDER PLANT -->
+        <div class="care-card">
+
+            <h3>
+                <button class="care-toggle" type="button"
+                    onclick="toggleCare(this)" aria-expanded="false">
+                    spider plant Care
+                </button>
+            </h3>
+
+            <div class="care-content" hidden>
+                <div class="care-topic">
+                    <h4>Watering</h4>
+                    <p>Water when the top layer of soil feels  dry.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Sunlight</h4>
+                    <p>Keep it in bright, indirect sunlight.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Soil</h4>
+                    <p>Use rich, well-draining potting soil.</p>
+                </div>
+
+                <div class="care-topic">
+                    <h4>Maintenance</h4>
+                    <p>Low  Maintenance. Avoid over watering.</p>
+                </div>
+            </div>
+        </div>
+
     </div>
 
 </section>
@@ -393,37 +442,39 @@
 
         <div class="gallery-container">
 
-            <div class="gallery-item">
-                <img src="https://.unsplash.com/photo-1497250681960-ef046c08a56e?w=600"
-                    alt="Indoor green plants">
-            </div>
+    <div class="gallery-item">
+        <img src="./images/snake plant.jpg" alt="Snake Plant">
+    </div>
 
-            <div class="gallery-item">
-                <img src="https://.unsplash.com/photo-1485955900006-10f4d324d411?w=600"
-                    alt="Decorative potted plant">
-            </div>
+    <div class="gallery-item">
+        <img src="./images/aloevera.jpg" alt="Aloe Vera">
+    </div>
 
-            <div class="gallery-item">
-                <img src="https://.unsplash.com/photo-1501004318641-b39e6451bec6?w=600"
-                    alt="Tropical plants">
-            </div>
+    <div class="gallery-item">
+        <img src="./images/peace lily.jpg" alt="Peace Lily">
+    </div>
 
-            <div class="gallery-item">
-                <img src="https://.unsplash.com/photo-1509423350716-97f9360b4e09?w=600"
-                    alt="Succulent collection">
-            </div>
+    <div class="gallery-item">
+        <img src="./images/money plant.jpg" alt="Money Plant">
+    </div>
 
-            <div class="gallery-item">
-                <img src="https://.unsplash.com/photo-1459156212016-c812468e2115?w=600"
-                    alt="Garden plants">
-            </div>
+    <div class="gallery-item">
+        <img src="./images/daisy plant.jpg" alt="Daisy Plant">
+    </div>
 
-            <div class="gallery-item">
-                <img src="https://.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
-                    alt="Lush green nature">
-            </div>
+    <div class="gallery-item">
+        <img src="./images/rose flower.jpg" alt="Rose Flower">
+    </div>
 
-        </div>
+    <div class="gallery-item">
+        <img src="./images/areca palm.jpg" alt="Areca Palm">
+    </div>
+
+    <div class="gallery-item">
+        <img src="./images/Jade plant.jpg" alt="Jade Plant">
+    </div>
+
+</div>
 
     </section>
 

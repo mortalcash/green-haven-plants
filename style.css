@@ -6,7 +6,7 @@
     box-sizing: border-box;
 }
 
-/* 2. Website colour variables */
+/* 2. Website color variables */
 :root {
     --primary-green: #234b35;
     --dark-green: #163524;
@@ -161,7 +161,8 @@ nav ul li a:hover {
 .plant-card img {
     width: 100%;
     height: 230px;
-    object-fit: cover;
+    object-fit:contain;
+    background-color: #f4f7f2;
 }
 
 /* PLANT NAME */
@@ -336,10 +337,13 @@ nav ul li a:hover {
 /* GALLERY IMAGES */
 .gallery-item img {
     width: 100%;
-    height: 250px;
-    object-fit: cover;
-    transition: transform 0.4s ease;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+    background-color: #f4f7f2;
 }
+
 
 /* IMAGE HOVER EFFECT */
 .gallery-item img:hover {
@@ -382,7 +386,9 @@ nav ul li a:hover {
 .gallery-item img {
     width: 100%;
     height: 250px;
-    object-fit: cover;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
     transition: transform 0.4s ease;
 }
 

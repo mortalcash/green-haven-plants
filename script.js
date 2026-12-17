@@ -129,7 +129,7 @@ function enquire(plant) {
         moneyPlant: "Money Plant",
         daisy: "Daisy Plant",
         rose: "Rose Plant",
-        monstera: "Monstera",
+        swissCheesePlant: "Swiss cheese plant",
         jadePlant: "Jade Plant",
         arecaPalm: "Areca Palm"
     };
